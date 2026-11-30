@@ -268,6 +268,13 @@ font-size:16px;
 font-weight:500;
 text-decoration:none;
 }
+.vis_pUuDC{
+border-width:1px 1px 1px 1px;
+border-color:rgb(var(--border_color_light));
+border-style: solid;
+box-shadow:4px 4px 0px rgb(var(--tint));text-decoration:none;
+transition:color 200ms ease, background-color 200ms ease, border-color 200ms ease, border-radius 200ms ease, outline-color 200ms ease, outline-width 200ms ease, outline-offset 200ms ease, text-decoration-color 200ms ease, fill 200ms ease, stroke 200ms ease, opacity 200ms ease, box-shadow 200ms ease, transform 200ms ease, translate 200ms ease, scale 200ms ease, rotate 200ms ease, filter 200ms ease, backdrop-filter 200ms ease;
+}
 .vis_tVOc3{
 font-size:19px;
 font-weight:500;
@@ -280,12 +287,6 @@ background-position: center center;
 border-width:1px 1px 1px 1px;
 border-color:rgb(var(--border_color_light));
 border-style: solid;
-color:rgb(var(--text_color));
-text-decoration:none;
-}
-.vis_xnAdq{
-font-size:20px;
-font-weight:500;
 color:rgb(var(--text_color));
 text-decoration:none;
 }
@@ -313,6 +314,12 @@ text-decoration:none;
 .vis_r7SS42{
 font-size:16px;
 font-weight:300;
+text-decoration:none;
+}
+.vis_xnAdq{
+font-size:20px;
+font-weight:500;
+color:rgb(var(--text_color));
 text-decoration:none;
 }
 .vis_Vm8gB4{
@@ -345,6 +352,13 @@ text-decoration:none;
 transition:color 150ms ease, background-color 150ms ease, border-color 150ms ease, border-radius 150ms ease, outline-color 150ms ease, outline-width 150ms ease, outline-offset 150ms ease, text-decoration-color 150ms ease, fill 150ms ease, stroke 150ms ease, opacity 150ms ease, box-shadow 150ms ease, transform 150ms ease, translate 150ms ease, scale 150ms ease, rotate 150ms ease, filter 150ms ease, backdrop-filter 150ms ease;
 }
 .vis_xl3Xj{
+border-width:1px 1px 1px 1px;
+border-color:rgb(var(--border_color_light));
+border-style: solid;
+box-shadow:4px 4px 0px rgb(var(--tint));text-decoration:none;
+transition:color 200ms ease, background-color 200ms ease, border-color 200ms ease, border-radius 200ms ease, outline-color 200ms ease, outline-width 200ms ease, outline-offset 200ms ease, text-decoration-color 200ms ease, fill 200ms ease, stroke 200ms ease, opacity 200ms ease, box-shadow 200ms ease, transform 200ms ease, translate 200ms ease, scale 200ms ease, rotate 200ms ease, filter 200ms ease, backdrop-filter 200ms ease;
+}
+.vis_E6Qbc1{
 border-width:1px 1px 1px 1px;
 border-color:rgb(var(--border_color_light));
 border-style: solid;
@@ -399,16 +413,23 @@ border-color:rgb(var(--grid_color));
 border-style: solid;
 text-decoration:none;
 }
-.vis_QnFQg1{
-background-color:rgb(var(--background));
-font-family:Montserrat, sans-serif;
-text-decoration:none;
+.vis_FFOHQ4{
+border-width:1px 1px 1px 1px;
+border-color:rgb(var(--border_color_light));
+border-style: solid;
+box-shadow:4px 4px 0px rgb(var(--tint));text-decoration:none;
+transition:color 200ms ease, background-color 200ms ease, border-color 200ms ease, border-radius 200ms ease, outline-color 200ms ease, outline-width 200ms ease, outline-offset 200ms ease, text-decoration-color 200ms ease, fill 200ms ease, stroke 200ms ease, opacity 200ms ease, box-shadow 200ms ease, transform 200ms ease, translate 200ms ease, scale 200ms ease, rotate 200ms ease, filter 200ms ease, backdrop-filter 200ms ease;
 }
 .vis_MkMEI1{
 font-size:14px;
 font-family:IBM Plex Mono,monospace;
 font-weight:400;
 color:rgb(var(--tint));
+text-decoration:none;
+}
+.vis_QnFQg1{
+background-color:rgb(var(--background));
+font-family:Montserrat, sans-serif;
 text-decoration:none;
 }
 .vis_LhZZ53{
@@ -630,6 +651,14 @@ text-decoration:none;
 box-shadow:10px 10px 0px rgb(var(--tint));text-decoration:none;
 transform:translateX(-6.00px) translateY(-6.00px) ;
 }
+.intr_eVqub:hover{
+box-shadow:10px 10px 0px rgb(var(--tint));text-decoration:none;
+transform:translateX(-6.00px) translateY(-6.00px) ;
+}
+.intr_rKjGk2:hover{
+box-shadow:10px 10px 0px rgb(var(--tint));text-decoration:none;
+transform:translateX(-6.00px) translateY(-6.00px) ;
+}
 .intr_XlOQN:hover{
 background-color:rgb(var(--text_color));
 color:rgb(var(--background));
@@ -651,6 +680,10 @@ transform:translateX(-6.00px) translateY(-6.00px) ;
 text-decoration:none;
 }
 .intr_78jvP3:hover{
+box-shadow:10px 10px 0px rgb(var(--tint));text-decoration:none;
+transform:translateX(-6.00px) translateY(-6.00px) ;
+}
+.intr_MuuHW:hover{
 box-shadow:10px 10px 0px rgb(var(--tint));text-decoration:none;
 transform:translateX(-6.00px) translateY(-6.00px) ;
 }
