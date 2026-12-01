@@ -1,5 +1,5 @@
 <!doctype html>
-<html data-vapor-wasm="/_vapor/vapor.f623d602b3.wasm" data-vapor-browser="/_vapor/browser.4c4c45d709.js" lang="en">
+<html data-vapor-wasm="/_vapor/vapor.881af3b524.wasm" data-vapor-browser="/_vapor/browser.4c4c45d709.js" lang="en">
 
 <head>
   <title>ryven: a Postgres dashboard you run yourself</title>
@@ -15,7 +15,7 @@
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <link rel="icon" href="/assets/icon.svg" type="image/svg+xml" />
-  <link rel="preload" href="/_vapor/vapor.f623d602b3.wasm" as="fetch" type="application/wasm" crossorigin />
+  <link rel="preload" href="/_vapor/vapor.881af3b524.wasm" as="fetch" type="application/wasm" crossorigin />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -282,10 +282,19 @@
 <div  id="Flex_xcxVE3-gk" data-vp="" class="lay_yFiLY pos_e8wtf3 mapa_pJCoD1 vis_BCPk83 ">
 <div  id="Flex_bpxeJ1-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_gDnjz2-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_YzbP21-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven postgres://user:password@localhost:5432/mydb</p>
+<p  id="Text_YzbP21-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">curl -fsSL https://raw.githubusercontent.com/vic-Rokx/ryven/main/install.sh | sh</p>
 </div>
 <button  id="CtxB_RPvip-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_AKrns1-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+</i>
+</button>
+</div>
+<div  id="Flex_1zaYe4-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_mh4sW1-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_uuwUU2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">ryven postgres://user:password@localhost:5432/mydb --open</p>
+</div>
+<button  id="CtxB_vUymX1-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
+<i  id="Icon_JSMuE1-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
 </i>
 </button>
 </div>
@@ -598,57 +607,24 @@
 <p  id="Text_TxLKB3-gk" data-vp="" style="line-height: 1.6;" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_ecJf31 ">Settings beyond the database go in the config file, the environment, or a .env beside it: the pool&#39;s size, the timeout, read-only, sign-in. The README has them all.</p>
 </div>
 <div  id="Flex_3KKx51-gk" data-vp="" class="lay_mh8xP1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_v3Hqp2-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Download it</p>
-<p  id="Text_7GYcB3-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">One binary for Linux (static, x86_64 and arm64) or macOS (Apple silicon and Intel).</p>
+<p  id="Text_v3Hqp2-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Install it</p>
+<p  id="Text_7GYcB3-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">One line puts the binary for your machine in ~/.local/bin, its checksum checked, and that on your PATH. Run it again to upgrade.</p>
 <div  id="Flex_jkS4P3-gk" data-vp="" class="lay_8IUT24 pos_e8wtf3 mapa_pJCoD1 vis_BCPk83 ">
 <div  id="Flex_VxvH83-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_JYkxi3-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_2lg82-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_4r4lT2 "># Linux, x86_64</p>
+<p  id="Text_2lg82-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">curl -fsSL https://raw.githubusercontent.com/vic-Rokx/ryven/main/install.sh | sh</p>
 </div>
+<button  id="CtxB_3fUxe-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
+<i  id="Icon_UfpTN3-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+</i>
+</button>
 </div>
 <div  id="Flex_A4T8R2-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_0Y0C8-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_1SZY5-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">curl -L https://github.com/vic-Rokx/ryven/releases/download/v0.6.0/ryven-v0.6.0-x86_64-linux-musl.tar.gz | tar -xz</p>
+<p  id="Text_1SZY5-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">ryven postgres://user:password@localhost:5432/mydb --open</p>
 </div>
 <button  id="CtxB_0dQm22-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_QwgSS1-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
-</i>
-</button>
-</div>
-<div  id="Flex_auuYg3-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<div  id="Flex_ci1YR2-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_Fq3TB1-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven postgres://user:password@localhost:5432/mydb</p>
-</div>
-<button  id="CtxB_pqJbC4-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
-<i  id="Icon_JYfnb2-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
-</i>
-</button>
-</div>
-<div  id="Flex_BDscG3-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<div  id="Flex_lvlVO1-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_EjYYT2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 "></p>
-</div>
-</div>
-<div  id="Flex_5twrL-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<div  id="Flex_ze6UU-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_TSJRq3-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_4r4lT2 "># macOS, Apple silicon: unquarantine the unsigned binary</p>
-</div>
-</div>
-<div  id="Flex_c6TzZ2-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<div  id="Flex_mB7xZ-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_Ni1601-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">curl -L https://github.com/vic-Rokx/ryven/releases/download/v0.6.0/ryven-v0.6.0-aarch64-macos.tar.gz | tar -xz</p>
-</div>
-<button  id="CtxB_1vwOK2-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
-<i  id="Icon_uCEG5-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
-</i>
-</button>
-</div>
-<div  id="Flex_q0mL41-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<div  id="Flex_7jZ803-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_3L0h91-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">xattr -d com.apple.quarantine ryven</p>
-</div>
-<button  id="CtxB_sF4va1-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
-<i  id="Icon_73ajR1-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
 </i>
 </button>
 </div>
@@ -660,7 +636,7 @@
 <div  id="Flex_LZAnS2-gk" data-vp="" class="lay_8IUT24 pos_e8wtf3 mapa_pJCoD1 vis_BCPk83 ">
 <div  id="Flex_dopuG-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_7sNcJ-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_QoIcD3-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven add staging postgres://reader:secret@db.example.com/app --read-only</p>
+<p  id="Text_QoIcD3-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">ryven add staging postgres://reader:secret@db.example.com/app --read-only</p>
 </div>
 <button  id="CtxB_XcHoV1-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_rX2oX-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
@@ -669,7 +645,7 @@
 </div>
 <div  id="Flex_vtc9F3-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_WvFIu-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_FR1xV4-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven staging --open      # starts it, and opens the browser</p>
+<p  id="Text_FR1xV4-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">ryven staging --open      # starts it, and opens the browser</p>
 </div>
 <button  id="CtxB_n6Dmn3-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_st3R92-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
@@ -678,7 +654,7 @@
 </div>
 <div  id="Flex_M20NS4-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_qsofk1-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_gt3tx2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven list                # the databases kept, without passwords</p>
+<p  id="Text_gt3tx2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">ryven list                # the databases kept, without passwords</p>
 </div>
 <button  id="CtxB_rkd9f3-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_AzaQM3-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
@@ -687,7 +663,7 @@
 </div>
 <div  id="Flex_a5DHP3-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_eXhd24-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_DYL4n-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven doctor staging      # TLS, pg_monitor, pg_stat_statements, read-only</p>
+<p  id="Text_DYL4n-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">ryven doctor staging      # TLS, pg_monitor, pg_stat_statements, read-only</p>
 </div>
 <button  id="CtxB_j7PV5-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_zq3DC1-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
@@ -697,21 +673,17 @@
 </div>
 </div>
 <div  id="Flex_h94if4-gk" data-vp="" class="lay_mh8xP1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_ZeDk01-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Or Docker</p>
-<p  id="Text_tESK64-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">With a Postgres of its own to look at, published on 127.0.0.1 only.</p>
+<p  id="Text_ZeDk01-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Or download it</p>
+<p  id="Text_tESK64-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">One binary for Linux (static, x86_64 and arm64) or macOS (Apple silicon and Intel), to put where you like.</p>
 <div  id="Flex_3gFC92-gk" data-vp="" class="lay_8IUT24 pos_e8wtf3 mapa_pJCoD1 vis_BCPk83 ">
 <div  id="Flex_PB7I61-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_yxos74-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_P531S4-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">git clone https://github.com/vic-Rokx/ryven &amp;&amp; cd ryven</p>
+<p  id="Text_P531S4-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_4r4lT2 "># Linux, x86_64</p>
 </div>
-<button  id="CtxB_ingLB3-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
-<i  id="Icon_QqE2L4-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
-</i>
-</button>
 </div>
 <div  id="Flex_VoOnU1-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_o5QVJ-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_zEAdQ4-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">docker compose up --build</p>
+<p  id="Text_zEAdQ4-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">curl -L https://github.com/vic-Rokx/ryven/releases/download/v0.6.0/ryven-v0.6.0-x86_64-linux-musl.tar.gz | tar -xz</p>
 </div>
 <button  id="CtxB_XobM33-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_3DS2o3-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
@@ -720,22 +692,41 @@
 </div>
 <div  id="Flex_vpEIb1-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_3dOzG1-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_2yjkd3-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">open http://localhost:8080</p>
+<p  id="Text_2yjkd3-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">./ryven postgres://user:password@localhost:5432/mydb</p>
 </div>
 <button  id="CtxB_qS9O43-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_NeULC-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
 </i>
 </button>
 </div>
+<div  id="Flex_Fy00K2-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_WpyuM4-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_9IL4k1-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 "></p>
+</div>
+</div>
+<div  id="Flex_U16e5-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_yE3ZG1-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_0kJEY2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_4r4lT2 "># macOS, Apple silicon: a browser&#39;s download is quarantined, so</p>
+</div>
+</div>
+<div  id="Flex_pUHeg2-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_aMZdJ4-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_Ysivo-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">xattr -d com.apple.quarantine ryven</p>
+</div>
+<button  id="CtxB_kQxbK2-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
+<i  id="Icon_gTINP1-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+</i>
+</button>
+</div>
 </div>
 </div>
 <div  id="Flex_OC8NW-gk" data-vp="" class="lay_mh8xP1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_lsqR33-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Or build it</p>
-<p  id="Text_EuBOF4-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">With Zig 0.16, for this machine or any other.</p>
+<p  id="Text_lsqR33-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Or Docker</p>
+<p  id="Text_EuBOF4-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">With a Postgres of its own to look at, published on 127.0.0.1 only.</p>
 <div  id="Flex_OmL292-gk" data-vp="" class="lay_8IUT24 pos_e8wtf3 mapa_pJCoD1 vis_BCPk83 ">
 <div  id="Flex_sYyGL2-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_k2dd32-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_pNU8y2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">zig build ryven</p>
+<p  id="Text_pNU8y2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">git clone https://github.com/vic-Rokx/ryven &amp;&amp; cd ryven</p>
 </div>
 <button  id="CtxB_rDSHU3-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_V0Q96-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
@@ -744,25 +735,58 @@
 </div>
 <div  id="Flex_13DT24-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
 <div  id="Flex_uEpHM-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<p  id="Text_T8CwG1-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">zig build ryven -Dryven-target=x86_64-linux-musl</p>
+<p  id="Text_T8CwG1-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">docker compose up --build</p>
 </div>
 <button  id="CtxB_iLLeR4-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
 <i  id="Icon_edvhO3-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
 </i>
 </button>
 </div>
+<div  id="Flex_fQJv6-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_ZLaPp3-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_hQZef3-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">open http://localhost:8080</p>
 </div>
-</div>
-<div  id="Flex_Up7a44-gk" data-vp="" class="lay_XonOy2 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
-<a  id="Redi_sYptd-gk" data-vp="" class="lay_j5f7v3 pos_e8wtf3 mapa_G5kA64 vis_LhZZ53 intr_W1CvM2 " href="https://github.com/vic-Rokx/ryven/releases/tag/v0.6.0">
-<i  id="Icon_UZD801-gk" data-vp="" class="bi bi-download lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+<button  id="CtxB_HGP4l2-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
+<i  id="Icon_wclE31-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
 </i>
-<p  id="Text_ltb023-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_QrnhR ">All downloads</p>
+</button>
+</div>
+</div>
+</div>
+<div  id="Flex_Up7a44-gk" data-vp="" class="lay_mh8xP1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_mLYKP-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_xnAdq ">Or build it</p>
+<p  id="Text_6PqLm2-gk" data-vp="" class="lay_1I8dE4 pos_e8wtf3 mapa_CrkEb2 vis_fXypP3 ">With Zig 0.16, for this machine or any other.</p>
+<div  id="Flex_2ZItI1-gk" data-vp="" class="lay_8IUT24 pos_e8wtf3 mapa_pJCoD1 vis_BCPk83 ">
+<div  id="Flex_O4gBI3-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_5Qy744-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_dUUax1-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">zig build ryven</p>
+</div>
+<button  id="CtxB_1z82P3-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
+<i  id="Icon_D4Vqp2-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+</i>
+</button>
+</div>
+<div  id="Flex_1EecV1-gk" data-vp="" class="lay_R2kCO1 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<div  id="Flex_9BATX3-gk" data-vp="" style="flex: 1 1 auto; min-width: 0;" class="lay_eK77S4 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<p  id="Text_OTUl64-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_1SsS74 ">zig build ryven -Dryven-target=x86_64-linux-musl</p>
+</div>
+<button  id="CtxB_IWvbP1-gk" data-vp="" class="lay_OG6Dc2 pos_e8wtf3 mapa_tFMrw3 vis_4VBoN1 intr_qohpd1 " aria-label="Copy this command">
+<i  id="Icon_V8odD3-gk" data-vp="" class="bi bi-clipboard lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+</i>
+</button>
+</div>
+</div>
+</div>
+<div  id="Flex_Yma4D1-gk" data-vp="" class="lay_XonOy2 pos_e8wtf3 mapa_CrkEb2 vis_gfo5Q1 ">
+<a  id="Redi_4EjhS-gk" data-vp="" class="lay_j5f7v3 pos_e8wtf3 mapa_G5kA64 vis_LhZZ53 intr_W1CvM2 " href="https://github.com/vic-Rokx/ryven/releases/tag/v0.6.0">
+<i  id="Icon_x00wP3-gk" data-vp="" class="bi bi-download lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+</i>
+<p  id="Text_2QDAv-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_QrnhR ">All downloads</p>
 </a>
-<a  id="Redi_3I1pX4-gk" data-vp="" class="lay_j5f7v3 pos_e8wtf3 mapa_G5kA64 vis_nCPuR3 intr_XlOQN " href="https://github.com/vic-Rokx/ryven#readme">
-<i  id="Icon_DWWBQ-gk" data-vp="" class="bi bi-book lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
+<a  id="Redi_WJ8dH1-gk" data-vp="" class="lay_j5f7v3 pos_e8wtf3 mapa_G5kA64 vis_nCPuR3 intr_XlOQN " href="https://github.com/vic-Rokx/ryven#readme">
+<i  id="Icon_lgwoN3-gk" data-vp="" class="bi bi-book lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_RpCl33 ">
 </i>
-<p  id="Text_34ozF-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_QrnhR ">Read the README</p>
+<p  id="Text_SagwR2-gk" data-vp="" class="lay_jXzf62 pos_e8wtf3 mapa_CrkEb2 vis_QrnhR ">Read the README</p>
 </a>
 </div>
 </div>
